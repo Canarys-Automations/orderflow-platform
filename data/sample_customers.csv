@@ -1,0 +1,6 @@
+customer_id,organization_name,tier,contact_email,sla_hours,region
+CUST-B2B-101,Northwind Logistics Pvt Ltd,ENTERPRISE,ops@northwind-demo.example.com,4,ap-south-1
+CUST-B2B-102,Contoso Cloud Networks,ENTERPRISE,procurement@contoso-demo.example.com,4,us-east-1
+CUST-B2B-105,Fabrikam Retail Systems,GROWTH,supplychain@fabrikam-demo.example.com,12,eu-west-1
+CUST-B2C-204,Aarav Menon,STANDARD,aarav.menon@demo-user.example.com,24,ap-south-1
+CUST-B2C-209,Elena Rostova,STANDARD,elena.rostova@demo-user.example.com,24,eu-central-1

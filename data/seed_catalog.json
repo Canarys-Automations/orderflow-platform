@@ -1,0 +1,82 @@
+[
+  {
+    "sku": "SKU-NET-1001",
+    "name": "Enterprise Wi-Fi 7 Access Point",
+    "category": "Networking",
+    "warehouse_zone": "BLR-WH-A1",
+    "unit_price_cents": 32900,
+    "on_hand": 48,
+    "reserved": 6,
+    "reorder_threshold": 15
+  },
+  {
+    "sku": "SKU-NET-1002",
+    "name": "24-Port Managed PoE+ Gigabit Switch",
+    "category": "Networking",
+    "warehouse_zone": "BLR-WH-A2",
+    "unit_price_cents": 54900,
+    "on_hand": 18,
+    "reserved": 4,
+    "reorder_threshold": 15
+  },
+  {
+    "sku": "SKU-CMP-2001",
+    "name": "ARM64 Edge Compute Gateway",
+    "category": "Compute",
+    "warehouse_zone": "BLR-WH-B1",
+    "unit_price_cents": 89900,
+    "on_hand": 12,
+    "reserved": 2,
+    "reorder_threshold": 10
+  },
+  {
+    "sku": "SKU-CMP-2002",
+    "name": "NVMe Gen4 2TB Industrial SSD",
+    "category": "Storage",
+    "warehouse_zone": "BLR-WH-B3",
+    "unit_price_cents": 21900,
+    "on_hand": 95,
+    "reserved": 10,
+    "reorder_threshold": 20
+  },
+  {
+    "sku": "SKU-PER-3001",
+    "name": "USB-C Dual-4K Thunderbolt Dock",
+    "category": "Peripherals",
+    "warehouse_zone": "MUM-WH-C1",
+    "unit_price_cents": 24900,
+    "on_hand": 64,
+    "reserved": 8,
+    "reorder_threshold": 15
+  },
+  {
+    "sku": "SKU-PER-3002",
+    "name": "Hardware Security Key (FIDO2 / NFC)",
+    "category": "Security",
+    "warehouse_zone": "MUM-WH-C2",
+    "unit_price_cents": 5500,
+    "on_hand": 140,
+    "reserved": 12,
+    "reorder_threshold": 30
+  },
+  {
+    "sku": "SKU-PWR-4001",
+    "name": "Rackmount 1500VA Smart UPS",
+    "category": "Power",
+    "warehouse_zone": "BLR-WH-D1",
+    "unit_price_cents": 64900,
+    "on_hand": 9,
+    "reserved": 3,
+    "reorder_threshold": 8
+  },
+  {
+    "sku": "SKU-CAB-5001",
+    "name": "Cat6A Shielded Patch Cable Pack (20x)",
+    "category": "Accessories",
+    "warehouse_zone": "MUM-WH-D4",
+    "unit_price_cents": 7900,
+    "on_hand": 210,
+    "reserved": 15,
+    "reorder_threshold": 40
+  }
+]
